@@ -1,0 +1,1 @@
+Open in Power BI/Tableau and connect to data/synthetic/cleaned_hospital_data.csv
